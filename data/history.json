@@ -19973,8 +19973,25 @@
     },
     {
       "date": "2026-12-08",
-      "added_oracles": null,
-      "total_cards": 16430,
+      "added_oracles": [
+        "e7a0b370-913d-4e96-8fb4-5df168405073",
+        "8fbfc5b1-2146-4d07-a5fe-5f025da31bd6",
+        "dba3dcc1-2177-4a8c-8cf3-7d4fb83c7a16",
+        "3f2ab9ff-10b8-494a-be7a-2fce172f62a3",
+        "36396a14-9d0b-4670-bf8a-5c346fdda197",
+        "5a343a5f-3f9b-43c3-8532-8391de7a5443",
+        "043370fd-9cfe-47ce-8019-e915cee1ae95",
+        "53129de9-4809-4c8c-9d11-37369899e70a",
+        "9e4656ba-c375-4ef8-ba1d-5a7b0833242f",
+        "e80772e2-8623-4094-81a2-70828b2b151c",
+        "69bc2afd-9f53-47f2-b9c8-f12732784e10",
+        "fd547632-a29a-4dad-a9da-155882391815",
+        "f5619a13-b229-4202-a217-bf6509706e77",
+        "2a9f2d69-328c-46f4-be37-60b85b197b72",
+        "6df1c314-b97b-4bbc-8b7e-a07785347a49",
+        "20418984-bc6d-42e5-ada6-30b5281925c0"
+      ],
+      "total_cards": 16446,
       "first_run": false,
       "added_cards": null
     }
