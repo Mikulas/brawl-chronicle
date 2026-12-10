@@ -19994,6 +19994,16 @@
       "total_cards": 16446,
       "first_run": false,
       "added_cards": null
+    },
+    {
+      "date": "2026-12-10",
+      "added_oracles": [
+        "30cd69a8-7893-4075-94ca-04450ff821d3",
+        "36937483-30cb-449a-8028-75017a124922"
+      ],
+      "total_cards": 16448,
+      "first_run": false,
+      "added_cards": null
     }
   ]
 }
